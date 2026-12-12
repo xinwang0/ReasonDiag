@@ -1,6 +1,6 @@
 # ReasonDiag
 
-This is the official dataset repository for the paper **When Robustness is Not Enough: Challenging LLMs with Structural Variants to Expose Reasoning-Pathway Overfitting**.
+This is the official dataset repository for the paper **When Robustness is Not Enough: Challenging LLMs with Structural Variants to Expose Reasoning-Pathway Overfitting**. The paper was accepted at **AAAI 2027**.
 
 ## What ReasonDiag measures
 
